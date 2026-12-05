@@ -1,72 +1,135 @@
+
 <div align="center">
 
 # Beckan Geronimo
 
-**Estudiante de Ingeniería Informática**
+### Software Developer in Training
 
-**Desarrollo Backend · Explorando Ingeniería de Software**
+**Backend Development · Software Engineering**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/beckan-geronimo)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/BeckanG728)
 
 </div>
 
 ---
 
-## Sobre mí
+## Perfil
 
-Soy estudiante de **Ingeniería Informática**, actualmente desarrollando mis conocimientos y habilidades en desarrollo de software.
+Estudiante de **Ingeniería Informática**, actualmente cursando el 7.º ciclo, con interés en el desarrollo de software y especial orientación hacia el **backend con Java y Spring Boot**.
 
-Mi principal interés está en el **desarrollo backend con Java**, mientras exploro progresivamente temas como diseño de software, bases de datos, concurrencia, sistemas distribuidos y arquitectura de software, también busco mejorar mis habilidades en desarrollo frontend que me permitan construir sistemas completos y de calidad.
+Me interesa comprender cómo se construyen sistemas mantenibles y escalables, explorando progresivamente áreas como:
 
-Me gusta **aprender construyendo**, experimentar con diferentes enfoques y comprender las decisiones que intervienen en el desarrollo de sistemas.
+- Diseño y arquitectura de software.
+- Bases de datos y modelado de información.
+- Concurrencia y sistemas distribuidos.
+- Desarrollo frontend para construir soluciones completas.
 
----
-
-## 🛠️ Tecnologías que use
-
-[![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,postgres,js,angular,html,css,git,github,docker,unity,cs)](https://skillicons.dev)
-
----
-
-## Lo que se o estoy aprendiendo
-
-| Área | Tecnologías / Conceptos |
-|---|---|
-| **Backend** | Java · Spring Boot · APIs REST |
-| **Frontend** | Angular · JavaScript · HTML · CSS |
-| **Bases de datos** | PostgreSQL · MySQL |
-| **Desarrollo de software** | Git · GitHub · Testing · Arquitectura de software |
-| **Explorando** | Diseño de software · Microservicios · Sistemas distribuidos |
+Me gusta **aprender construyendo**, experimentar con diferentes enfoques y comprender las decisiones detrás de cada implementación.
 
 ---
 
-## Proyectos relevantes
+## Tecnologías
 
-| Proyecto | Categoría | Descripción | Enfoque | Tecnologías |
-|---|---|---|---|---|
-| [**FleetControl**](https://github.com/sb-geronimo/Equipo3-ProyectoBytesColaborativos) | Gestión | Gestión de flotas y rutas | Microservicios, Circuit Breaker | Java, Spring Boot, PostgreSQL, Maven, Docker |
-| [**BankCore**](https://github.com/BeckanG728/bankcore-microservices) | Gestión | Gestión bancaria de cuentas y clientes | Microservicios, Docker | Java, Spring Boot, PostgreSQL, Maven, Docker |
-| [**BlindSector**](https://github.com/BeckanG728/blind-sector) | Entretenimiento | Juego táctico en cuadrícula | Predicción, Frontend 3D, Estrategia | Java, Three.js |
-| [**Último Aliento**](https://github.com/BeckanG728/ultimo-aliento) | Entretenimiento | Videojuego 3D para Windows | 3D, Laberinto, Primera Persona | Unity, C# |
-| [**ByteBank**](https://github.com/Jorexdev/bytebank-equipo-01) | Gestión | Sistema bancario | Microservicios, Finanzas, Correcciones | Java, Springboot, PostgreSQL, Docker |
+<table>
+  <tr>
+    <td align="center">
+      <strong>Backend</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=java,spring" />
+    </td>
+    <td align="center">
+      <strong>Frontend</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=angular,js,html,css" />
+    </td>
+    <td align="center">
+      <strong>Bases de datos</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+    </td>
+    <td align="center">
+      <strong>Herramientas</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,docker,maven" />
+    </td>
+    <td align="center">
+      <strong>Otros</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=cs,unity" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Explorando actualmente
+## Conocimientos y tecnologías de interes
 
-- Diseño y arquitectura de software
-- Diseño y gestión de bases de datos
-- Microservicios
-- Sistemas distribuidos
+| Área | Tecnologías y conceptos |
+|:---|:---|
+| **Backend** | Java, Spring Boot, APIs REST |
+| **Frontend** | Angular, TypeScript, JavaScript, HTML, CSS |
+| **Bases de datos** | PostgreSQL, MySQL, modelado relacional |
+| **Herramientas** | Git, GitHub, Docker, Maven, Postman |
+
+---
+
+## Proyectos
+
+### Software empresariales y de gestión
+
+**[FleetControl](https://github.com/sb-geronimo/Equipo3-ProyectoBytesColaborativos)** - **Colaborativo**
+
+Sistema de gestión de flotas y rutas.
+
+`Java` `Spring Boot` `PostgreSQL` `Docker` `Microservicios`
+
+**[BankCore](https://github.com/BeckanG728/bankcore-microservices)** - **Colaborativo**
+
+Sistema de gestión bancaria de cuentas y clientes basado en una arquitectura de microservicios.
+
+`Java` `Spring Boot` `PostgreSQL` `Docker`
+
+**[ByteBank](https://github.com/Jorexdev/bytebank-equipo-01)** - **Colaborativo**
+
+Sistema bancario desarrollado mediante microservicios.
+
+`Java` `Spring Boot` `PostgreSQL` `Docker`
+
+### Videojuegos
+
+**[BlindSector](https://github.com/BeckanG728/blind-sector)** - **Colaborativo**
+
+Juego táctico en cuadrícula con elementos de predicción y estrategia.
+
+`Java` `Three.js`
+
+**[Último Aliento](https://github.com/BeckanG728/ultimo-aliento)** - **Individual**
+
+Videojuego 3D para Windows con mecánicas de exploración en primera persona.
+
+`Unity` `C#`
+
+---
+
+## Actualmente explorando
+
+- Diseño y arquitectura de software.
+- Modelado y gestión de bases de datos.
+- Microservicios y sistemas distribuidos.
+- Buenas prácticas de desarrollo backend.
 
 ---
 
 ## Actividad
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=BeckanG728&theme=highcontrast&hide_border=true&border_radius=5&locale=es&date_format=j%20M%5B%20Y%5D&mode=weekly)](https://git.io/streak-stats)
+<div align="center">
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=BeckanG728&theme=highcontrast&hide_border=true&locale=es)](https://git.io/streak-stats)
 
 ![Metrics](https://raw.githubusercontent.com/BeckanG728/BeckanG728/main/github-metrics.svg)
 
+</div>
+
 ---
 
-## 📬 Contacto
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beckan-geronimo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Beckan_Geronimo-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/beckan-geronimo)
+
+</div>

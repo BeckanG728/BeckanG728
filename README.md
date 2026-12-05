@@ -8,7 +8,7 @@
 **Backend Development · Software Engineering**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/beckan-geronimo)
-
+[![Gmail](https://img.shields.io/badge/Gmail-Conect-D14836?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=sb.geronimo.v@gmail.com)
 
 </div>
 

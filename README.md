@@ -40,13 +40,13 @@ Me gusta **aprender construyendo**, experimentar con diferentes enfoques y compr
 
 ## Proyectos relevantes
 
-| Proyecto | Descripción | Enfoque | Tecnologías |
-|---|---|---|---|
-| [**FleetControl**](https://github.com/sb-geronimo/Equipo3-ProyectoBytesColaborativos) | Gestión de flotas y rutas | Microservicios, Circuit Breaker | Java, Spring Boot, PostgreSQL, Maven, Docker |
-| [**BankCore**](https://github.com/BeckanG728/bankcore-microservices) | Gestión bancaria | Microservicios, Docker | Java, Spring Boot, PostgreSQL, Maven, Docker |
-| [**SportPulse**](https://github.com/BeckanG728/Equipo10-SportPulseMS) | Plataforma deportiva | Microservicios | Java, Spring Boot |
-| [**BlindSector**](https://github.com/BeckanG728/blind-sector) | Juego táctico en cuadrícula | Predicción, Frontend 3D, Estrategia | Java, Three.js |
-| [**Último Aliento**](https://github.com/BeckanG728/ultimo-aliento) | Videojuego 3D para Windows | 3D, Laberinto, Primera Persona | Unity, C# |
+| Proyecto | Categoría | Descripción | Enfoque | Tecnologías |
+|---|---|---|---|---|
+| [**FleetControl**](https://github.com/sb-geronimo/Equipo3-ProyectoBytesColaborativos) | Gestión | Gestión de flotas y rutas | Microservicios, Circuit Breaker | Java, Spring Boot, PostgreSQL, Maven, Docker |
+| [**BankCore**](https://github.com/BeckanG728/bankcore-microservices) | Gestión | Gestión bancaria de cuentas y clientes | Microservicios, Docker | Java, Spring Boot, PostgreSQL, Maven, Docker |
+| [**BlindSector**](https://github.com/BeckanG728/blind-sector) | Entretenimiento | Juego táctico en cuadrícula | Predicción, Frontend 3D, Estrategia | Java, Three.js |
+| [**Último Aliento**](https://github.com/BeckanG728/ultimo-aliento) | Entretenimiento | Videojuego 3D para Windows | 3D, Laberinto, Primera Persona | Unity, C# |
+| [**ByteBank**](https://github.com/Jorexdev/bytebank-equipo-01) | Gestión | Sistema bancario | Microservicios, Finanzas, Correcciones | Java, Springboot, PostgreSQL, Docker |
 
 ---
 

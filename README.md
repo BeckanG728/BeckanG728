@@ -127,9 +127,3 @@ Videojuego 3D para Windows con mecánicas de exploración en primera persona.
 </div>
 
 ---
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Beckan_Geronimo-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/beckan-geronimo)
-
-</div>

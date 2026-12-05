@@ -8,7 +8,7 @@
 **Backend Development · Software Engineering**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/beckan-geronimo)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/BeckanG728)
+
 
 </div>
 

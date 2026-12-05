@@ -73,7 +73,7 @@ Me gusta **aprender construyendo**, experimentar con diferentes enfoques y compr
 
 ### Software empresariales y de gestión
 
-**[FleetControl](https://github.com/sb-geronimo/Equipo3-ProyectoBytesColaborativos)** - **Colaborativo**
+**[FleetControl](https://github.com/BeckanG728/Equipo3-FleetControl)** - **Colaborativo**
 
 Sistema de gestión de flotas y rutas.
 
